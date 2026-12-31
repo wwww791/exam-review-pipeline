@@ -1,0 +1,11 @@
+.env
+.tmp/
+素材/
+out/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.swp
+.DS_Store
+Thumbs.db
